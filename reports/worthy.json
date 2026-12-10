@@ -1,0 +1,46 @@
+{
+  "site": "https://plat.besi.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/category/uncategorized/",
+      "score": 80
+    },
+    {
+      "url": "/",
+      "score": 91
+    },
+    {
+      "url": "/jangkauan/",
+      "score": 89
+    },
+    {
+      "url": "/kontak/",
+      "score": 89
+    },
+    {
+      "url": "/plat-bordes/",
+      "score": 94
+    },
+    {
+      "url": "/plat-hitam/",
+      "score": 91
+    },
+    {
+      "url": "/plat-kapal/",
+      "score": 91
+    },
+    {
+      "url": "/plat-lubang/",
+      "score": 90
+    },
+    {
+      "url": "/plat-strip/",
+      "score": 94
+    },
+    {
+      "url": "/tentang/",
+      "score": 94
+    }
+  ]
+}
